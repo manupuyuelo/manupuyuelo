@@ -11,7 +11,7 @@ I am Manu Puyuelo and you can find out more about me just below.</b><br><br>
     <a href="https://www.linkedin.com/in/manupuyuelo">
         <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
     </a>
-    <a href="https://manupuyuelo.com">
+    <a href="https://www.addedsugar.fr/manupuyuelo">
         <img src="https://img.shields.io/badge/Portfolio-black?style=flat-square&logo=website" alt="Portfolio">
     </a>
 </p>
