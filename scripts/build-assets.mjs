@@ -96,4 +96,9 @@ const chips = (file, width, size) => {
 };
 chips("assets/tech.svg", 1200, 22);
 chips("assets/tech-mobile.svg", 560, 22);
+// 4. Rule between projects: the site's hairline (filet), lighter than GitHub's thick <hr>.
+write("assets/rule.svg", `
+  <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" preserveAspectRatio="none">
+    <line x1="0" x2="1200" y1="12" y2="12" stroke="${ink.rule}" stroke-width="2"/>
+  </svg>`);
 console.log("assets built");

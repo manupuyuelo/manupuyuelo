@@ -11,19 +11,39 @@
 
 ## Projects
 
-### [Choose](https://www.addedsugar.fr/projets/choose) <sub>2023 → today</sub>
-<a href="https://www.addedsugar.fr/projets/choose"><img src="assets/covers/choose.svg" width="100%" alt="Choose's internal tools: product sheets prepared for a sale."></a>
+### [Choose](https://www.addedsugar.fr/projets/choose)
 
-A mobile marketplace of flash sales for ethical brands.<br>**Lead front of the team, crawler and Chrome extension built from scratch.**<br><sub>Backend, lead front, AI · freelance, long-term</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/choose)**
+<a href="https://www.addedsugar.fr/projets/choose"><img src="assets/covers/choose.svg" width="560" alt="Choose's internal tools: product sheets prepared for a sale."></a>
 
-### [Ourson](https://www.addedsugar.fr/projets/ourson) <sub>2026</sub>
-<a href="https://www.addedsugar.fr/projets/ourson"><img src="assets/covers/ourson.svg" width="100%" alt="Four screens of the Ourson app: sleep, meals, play."></a>
+A mobile marketplace of flash sales for ethical brands.<br>**Lead front of the team, crawler and Chrome extension built from scratch.**
 
-An app for parents of children aged 0 to 3: meals, sleep and play, shared by the family.<br>**iOS and Android app and its site, designed and built alone.**<br><sub>Founder and developer</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/ourson)**
+2023 → today · Backend, lead front, AI · freelance, long-term
 
-### [Les Inverti.e.s](https://www.addedsugar.fr/projets/inverties) <sub>2024 → today</sub>
-<a href="https://www.addedsugar.fr/projets/inverties"><img src="assets/covers/inverties.svg" width="100%" alt="The Les Inverti.e.s site on a phone: events calendar and posters."></a>
+<img src="assets/rule.svg" width="100%" height="24" alt="">
 
-A queer collective in Paris that only lived on Instagram.<br>**Site, back-office and the whole infrastructure, built from zero.**<br><sub>Art direction, front, back, hosting · freelance</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/inverties)**
+### [Ourson](https://www.addedsugar.fr/projets/ourson)
 
-**Before code, seven years in product:** CPO then COO of **Vizzit** (100,000 users in three months), CMO of **Green-Acres** (8 countries), product manager at **Reckitt** and **L'Oréal**. Then La Capsule, a development bootcamp, in 2023.
+<a href="https://www.addedsugar.fr/projets/ourson"><img src="assets/covers/ourson.svg" width="560" alt="Four screens of the Ourson app: sleep, meals, play."></a>
+
+An app for parents of children aged 0 to 3: meals, sleep and play, shared by the family.<br>**iOS and Android app and its site, designed and built alone.**
+
+2026 · Founder and developer
+
+<img src="assets/rule.svg" width="100%" height="24" alt="">
+
+### [Les Inverti.e.s](https://www.addedsugar.fr/projets/inverties)
+
+<a href="https://www.addedsugar.fr/projets/inverties"><img src="assets/covers/inverties.svg" width="560" alt="The Les Inverti.e.s site on a phone: events calendar and posters."></a>
+
+A queer collective in Paris that only lived on Instagram.<br>**Site, back-office and the whole infrastructure, built from zero.**
+
+2024 → today · Art direction, front, back, hosting · freelance
+
+## Before code
+
+Seven years in product, then a development bootcamp.
+
+- **Vizzit**, CPO then COO · 2020 → 2022 · 100,000 users in three months
+- **Green-Acres**, CMO · 2018 → 2020 · acquisition in 8 countries
+- **Reckitt** and **L'Oréal**, product manager · 2015 → 2018
+- **La Capsule**, web and mobile development · 2023
