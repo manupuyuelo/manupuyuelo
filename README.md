@@ -1,6 +1,8 @@
 <a href="https://www.addedsugar.fr/"><img src="assets/header.svg" width="100%" alt="Manu Puyuelo"></a>
 
-**Senior fullstack developer · AI product engineer.** With seven years of product experience, I design and ship web and mobile apps, AI included.
+**Senior fullstack developer · AI product engineer.** 
+
+With seven years of product experience, I design and ship web and mobile apps, AI included.
 
 [addedsugar.fr](https://www.addedsugar.fr/) · [LinkedIn](https://www.linkedin.com/in/puyuelomanu/) · [manu@addedsugar.fr](mailto:manu@addedsugar.fr) · Paris, remote
 
