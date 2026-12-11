@@ -1,0 +1,12 @@
+{
+  "name": "manupuyuelo-profile",
+  "private": true,
+  "type": "module",
+  "description": "Builds the images of my GitHub profile README from the AddedSugar design tokens.",
+  "scripts": {
+    "build": "node scripts/build-assets.mjs"
+  },
+  "devDependencies": {
+    "simple-icons": "16.38.1"
+  }
+}

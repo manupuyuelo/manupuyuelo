@@ -1,0 +1,6 @@
+# Notes de design locales (impeccable), jamais publiées sur le profil
+PRODUCT.md
+DESIGN.md
+.impeccable/
+preview/
+node_modules/

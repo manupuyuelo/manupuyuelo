@@ -1,52 +1,29 @@
-<h1 align="center"> Hi there! <img src="https://media.tenor.com/SNL9_xhZl9oAAAAi/waving-hand-joypixels.gif" width="36px" alt="👋"></h1>
+<a href="https://www.addedsugar.fr/"><img src="assets/header.svg" width="100%" alt="Manu Puyuelo"></a>
 
-<p align="center">
-    <b>Welcome to my page! 
-        <br/>
-I am Manu Puyuelo and you can find out more about me just below.</b><br><br>
-    <i>
-👨‍💻 Fullstack Developer | 👨‍🎓 Graduated from La Capsule & emlyon Business School<br/>
- 💼 7-year in Product & Marketing @Green-Acres, @L'Oréal & @Reckitt Benckiser
-    </i><br><br>
-    <a href="https://www.linkedin.com/in/manupuyuelo">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
-    </a>
-    <a href="https://www.addedsugar.fr/manupuyuelo">
-        <img src="https://img.shields.io/badge/Portfolio-black?style=flat-square&logo=website" alt="Portfolio">
-    </a>
-</p>
+**Senior fullstack developer · AI product engineer.** With seven years of product experience, I design and ship web and mobile apps, AI included.
 
-## Languages, Technologies & Frameworks
-[![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/ManuPuyuelo)
-[![TypeScript](https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript)](https://github.com/ManuPuyuelo)
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/ManuPuyuelo)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/ManuPuyuelo)
-[![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)](https://github.com/ManuPuyuelo)
-[![React Native](https://img.shields.io/badge/react_native-black?style=for-the-badge&logo=react)](https://github.com/ManuPuyuelo)
-<br/>
-[![Node.js](https://img.shields.io/badge/node.js-black?style=for-the-badge&logo=nodedotjs)](https://github.com/ManuPuyuelo)
-[![Express](https://img.shields.io/badge/express-black?style=for-the-badge&logo=express)](https://github.com/ManuPuyuelo)
-[![MongoDB](https://img.shields.io/badge/mongodb-black?style=for-the-badge&logo=mongodb)](https://github.com/ManuPuyuelo)
+[addedsugar.fr](https://www.addedsugar.fr/) · [LinkedIn](https://www.linkedin.com/in/puyuelomanu/) · [manu@addedsugar.fr](mailto:manu@addedsugar.fr) · Paris, remote
 
-## Stats
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tech-mobile.svg">
+  <img src="assets/tech.svg" width="100%" alt="TypeScript, React, React Native, Next.js, Node.js, GraphQL, PostgreSQL, Claude, Gemini, Langfuse, WordPress, Shopify">
+</picture>
 
-<p align="center">
- <a href="https://github.com/ManuPuyuelo">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManuPuyuelo&hide_border=true&card_width=338&theme=buefy" />
-  </a>
-   <a href="https://github.com/ManuPuyuelo">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ManuPuyuelo&theme=buefy" />
-  </a>
-    <br/>
- <a href="https://github.com/ManuPuyuelo">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManuPuyuelo&theme=buefy" />
-  </a>
+## Projects
 
-</p>
+### [Choose](https://www.addedsugar.fr/projets/choose) <sub>2023 → today</sub>
+<a href="https://www.addedsugar.fr/projets/choose"><img src="assets/covers/choose.svg" width="100%" alt="Choose's internal tools: product sheets prepared for a sale."></a>
 
+A mobile marketplace of flash sales for ethical brands.<br>**Lead front of the team, crawler and Chrome extension built from scratch.**<br><sub>Backend, lead front, AI · freelance, long-term</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/choose)**
 
-<p align="center">
-  <a href="https://github.com/ManuPuyuelo">
-    <img src="https://komarev.com/ghpvc/?username=ManuPuyuelo&color=FF3366&style=flat)" />
-  </a>
-</p>
+### [Ourson](https://www.addedsugar.fr/projets/ourson) <sub>2026</sub>
+<a href="https://www.addedsugar.fr/projets/ourson"><img src="assets/covers/ourson.svg" width="100%" alt="Four screens of the Ourson app: sleep, meals, play."></a>
+
+An app for parents of children aged 0 to 3: meals, sleep and play, shared by the family.<br>**iOS and Android app and its site, designed and built alone.**<br><sub>Founder and developer</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/ourson)**
+
+### [Les Inverti.e.s](https://www.addedsugar.fr/projets/inverties) <sub>2024 → today</sub>
+<a href="https://www.addedsugar.fr/projets/inverties"><img src="assets/covers/inverties.svg" width="100%" alt="The Les Inverti.e.s site on a phone: events calendar and posters."></a>
+
+A queer collective in Paris that only lived on Instagram.<br>**Site, back-office and the whole infrastructure, built from zero.**<br><sub>Art direction, front, back, hosting · freelance</sub><br>**[Case&nbsp;study&nbsp;→](https://www.addedsugar.fr/projets/inverties)**
+
+**Before code, seven years in product:** CPO then COO of **Vizzit** (100,000 users in three months), CMO of **Green-Acres** (8 countries), product manager at **Reckitt** and **L'Oréal**. Then La Capsule, a development bootcamp, in 2023.
